@@ -19,7 +19,7 @@ export default function TextHeart() {
 
     let animationFrameId: number;
     let points: Point[] = [];
-    const text = "LORY";
+    const text = "NICOLE";
     const fontSize = 14;
 
     const resize = () => {
